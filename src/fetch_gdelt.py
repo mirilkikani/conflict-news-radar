@@ -25,12 +25,17 @@ QUERY = (
 )
 MAX_RECORDS = 250          # hard limit of the API
 WINDOW_HOURS = 12          # 2 windows per day
-WAIT_SECONDS = 6           # GDELT asks for about 1 request every 5 seconds
+WAIT_SECONDS = 8           # GDELT asks for about 1 request every 5 seconds
+MAX_ATTEMPTS = 4           # retries for errors and empty answers
 HEADERS = {"User-Agent": "conflict-news-radar (student portfolio project)"}
 
 
 def fetch_window(start: datetime, end: datetime) -> list[dict]:
-    """Ask GDELT for headlines between start and end (UTC). Retry 3 times."""
+    """Ask GDELT for headlines between start and end (UTC).
+
+    An empty answer for a 12-hour window of world news almost always means GDELT
+    was busy, so empty answers are retried too, with a longer wait each time.
+    """
     params = {
         "query": QUERY,
         "mode": "artlist",
@@ -40,18 +45,22 @@ def fetch_window(start: datetime, end: datetime) -> list[dict]:
         "startdatetime": start.strftime("%Y%m%d%H%M%S"),
         "enddatetime": end.strftime("%Y%m%d%H%M%S"),
     }
-    for attempt in range(1, 4):
+    for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
             resp = requests.get(API_URL, params=params, headers=HEADERS, timeout=60)
             text = resp.text.strip()
             if resp.status_code == 200 and text.startswith("{"):
-                data = json.loads(text, strict=False)
-                return data.get("articles", [])
-            print(f"   attempt {attempt}: status {resp.status_code}, answer: {text[:80]!r}")
+                articles = json.loads(text, strict=False).get("articles", [])
+                if articles:
+                    return articles
+                print(f"   attempt {attempt}: empty answer")
+            else:
+                print(f"   attempt {attempt}: status {resp.status_code}, answer: {text[:80]!r}")
         except (requests.RequestException, json.JSONDecodeError) as err:
             print(f"   attempt {attempt}: {err}")
-        time.sleep(WAIT_SECONDS * 2)
-    print("   giving up on this window")
+        if attempt < MAX_ATTEMPTS:
+            time.sleep(15 * attempt)   # wait 15 s, 30 s, 45 s
+    print("   still empty after all attempts")
     return []
 
 
@@ -73,14 +82,14 @@ def main() -> None:
     minutes = len(windows) * (WAIT_SECONDS + 2) / 60
     print(f"Fetching {args.days} days in {len(windows)} requests (about {minutes:.0f} minutes)")
 
-    rows, windows_at_limit, empty_windows = [], 0, 0
+    rows, windows_at_limit, empty_windows = [], 0, []
     for i, (start, end) in enumerate(windows, start=1):
         articles = fetch_window(start, end)
         print(f"{i:>3}/{len(windows)}  {start:%Y-%m-%d %H:%M}  {len(articles):>3} headlines")
         if len(articles) >= MAX_RECORDS:
             windows_at_limit += 1
         if not articles:
-            empty_windows += 1
+            empty_windows.append(f"{start:%Y-%m-%d %H:%M}")
         for a in articles:
             rows.append({
                 "title": a.get("title"),
@@ -106,7 +115,9 @@ def main() -> None:
     print("\n--- Summary ---")
     print(f"Saved to: {out.relative_to(ROOT)}")
     print(f"Period (UTC): {start_all:%Y-%m-%d} to {end_all - timedelta(days=1):%Y-%m-%d}")
-    print(f"Requests: {len(windows)}  (empty: {empty_windows}, hit the 250 limit: {windows_at_limit})")
+    print(f"Windows: {len(windows)}  (still empty: {len(empty_windows)}, hit the 250 limit: {windows_at_limit})")
+    if empty_windows:
+        print("Empty windows:", ", ".join(empty_windows))
     print(f"Rows: {len(df)}")
     print(f"Unique URLs: {df['url'].nunique()}")
     print(f"Unique titles: {df['title'].nunique()}")
