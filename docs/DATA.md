@@ -8,9 +8,11 @@
 - Query: English-language articles that mention protest, riot, clashes, attack,
   airstrike, shelling, bombing, ceasefire, troops or sanctions.
 - Limits: the API covers roughly the last 3 months, returns at most 250 articles
-  per request, and asks for about one request every 5 seconds. We ask for each day
-  in two 12-hour windows, and the script reports how many windows hit the 250 limit
-  (those windows are a sample, not every article).
+  per request, and answers "429 too many requests" when asked too fast. In our first
+  runs most requests got a 429 even with 6-8 s pauses. The script therefore waits 20 s
+  between requests, waits 30-240 s after a 429, saves each 12-hour window separately
+  and only asks for missing windows on the next run. It reports how many windows are
+  missing and how many hit the 250 limit (those windows are a sample, not every article).
 - "Source country" is the publisher's country, not where the event happened.
   Event countries come later from named entity recognition (spaCy).
 

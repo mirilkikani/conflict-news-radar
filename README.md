@@ -3,7 +3,7 @@
 A Python NLP project that reads public news headlines about conflicts, sorts them by
 event type, finds countries and actors, and builds a daily risk index per country.
 
-**Status:** work in progress (day 2: data download). No results yet.
+**Status:** work in progress (day 3: cleaning). No model results yet.
 
 ## Planned steps
 1. Collect headlines from the GDELT Project
@@ -22,6 +22,22 @@ python -m venv .venv
 pip install -r requirements.txt
 python src\check_setup.py
 ```
+
+## Cleaning (day 3)
+`python src\clean_headlines.py` removes empty titles, duplicate URLs, website names
+(for example "... | Ludhiana News"), GDELT's extra spaces ("Ex - Brit ," -> "Ex-Brit,"),
+very short titles and duplicate titles. Every step is counted in
+[docs/cleaning_counts.csv](docs/cleaning_counts.csv).
+
+| Step | Rows | Removed |
+|---|---:|---:|
+| Raw headlines (saved windows) | 6,963 | |
+| Duplicate URLs | 6,932 | 31 |
+| Fewer than 4 words after cleaning | 6,855 | 77 |
+| Duplicate titles (same story on many sites) | 4,685 | 2,170 |
+
+4,685 clean headlines over 24 days (3-29 Nov 2026); some 12-hour windows are still
+missing because the API often answered "429 too many requests".
 
 ## Data
 Headlines: [The GDELT Project](https://www.gdeltproject.org/) (free, citation required).
