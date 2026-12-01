@@ -1,0 +1,8 @@
+step,rows,removed
+1. Raw headlines (all saved windows),6963,0
+2. Without empty titles,6963,0
+3. English only,6963,0
+4. With a valid date,6963,0
+5. Without duplicate URLs,6932,31
+6. At least 4 words after cleaning,6855,77
+7. Without duplicate titles,4685,2170
