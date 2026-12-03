@@ -3,7 +3,7 @@
 A Python NLP project that reads public news headlines about conflicts, sorts them by
 event type, finds countries and actors, and builds a daily risk index per country.
 
-**Status:** work in progress (day 3: cleaning). No model results yet.
+**Status:** work in progress (day 4: hand labels). No model results yet.
 
 ## Planned steps
 1. Collect headlines from the GDELT Project
@@ -38,6 +38,14 @@ very short titles and duplicate titles. Every step is counted in
 
 4,685 clean headlines over 24 days (3-29 Nov 2026); some 12-hour windows are still
 missing because the API often answered "429 too many requests".
+
+## Hand-labelled test set (days 4-5)
+200 randomly picked clean headlines, labelled by me with 5 labels (not_conflict, protest,
+armed_violence, threat_coercion, diplomacy) using the rules in
+[docs/LABELLING_GUIDE.md](docs/LABELLING_GUIDE.md). Tool: `python src\label_tool.py`.
+A second check (by Claude) flagged 19 of the first 100 labels that broke the guide;
+I reviewed them and accepted the changes. Mix after 100: 70 not_conflict, 13 armed_violence,
+9 threat_coercion, 4 protest, 4 diplomacy.
 
 ## Data
 Headlines: [The GDELT Project](https://www.gdeltproject.org/) (free, citation required).
