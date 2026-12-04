@@ -6,3 +6,4 @@ pytest
 scikit-learn
 torch
 sentence-transformers
+google-genai
