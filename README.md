@@ -3,7 +3,7 @@
 A Python NLP project that reads public news headlines about conflicts, sorts them by
 event type, finds countries and actors, and builds a daily risk index per country.
 
-**Status:** work in progress (day 6: classifier A).
+**Status:** work in progress (day 7: classifier A vs Gemini).
 
 ## Planned steps
 1. Collect headlines from the GDELT Project
@@ -63,6 +63,37 @@ Per-label F1 (embeddings): not_conflict 0.91, protest 0.67, armed_violence 0.65,
 diplomacy 0.54, threat_coercion 0.24. threat_coercion is the weakest: it is often
 confused with armed_violence and diplomacy. Protest and diplomacy have only 9 and 11
 examples, so their scores are uncertain.
+
+## Classifier B: Gemini zero-shot, and the comparison (day 7)
+Gemini (`gemini-3.5-flash-lite`, temperature 0) gets only the 5 label definitions, no examples
+and no training, and labels the same 200 headlines (20 per request, 0 invalid answers).
+`python src\classifier_b.py`
+
+| On the same 200 hand labels | A: embeddings + LR | B: Gemini zero-shot |
+|---|---:|---:|
+| Accuracy | 0.800 | **0.850** |
+| Macro F1 | 0.602 | **0.769** |
+| F1 not_conflict | **0.91** | 0.90 |
+| F1 protest | 0.67 | **0.76** |
+| F1 armed_violence | 0.65 | **0.89** |
+| F1 threat_coercion | 0.24 | **0.69** |
+| F1 diplomacy | 0.54 | **0.61** |
+
+A and B give the same label on 73% of headlines.
+
+What this shows:
+- Gemini is clearly better on the rare and fuzzy labels (threat_coercion 0.69 vs 0.24),
+  because it understands the definitions; A has only 9-22 examples per conflict label.
+- Gemini over-calls conflict: 24 of 144 not_conflict headlines got a conflict label
+  (11 of them diplomacy, so diplomacy precision is only 0.45).
+- Trade-offs: A is free, runs offline in seconds and gives the same answer every time.
+  B needs an API key and internet, and the free tier answered "503 model unavailable"
+  3 times in 10 requests (the script retried).
+
+Fairness notes: A is tested with 5-fold cross-validation, B needs no training. Gemini's
+prompt contains the same rules as my labelling guide, and some hard-case rules were written
+while labelling, which may favour B. The labels were cross-checked with another AI (Claude),
+which could make them closer to how language models judge.
 
 ## Data
 Headlines: [The GDELT Project](https://www.gdeltproject.org/) (free, citation required).
