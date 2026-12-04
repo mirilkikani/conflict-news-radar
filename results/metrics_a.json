@@ -1,0 +1,32 @@
+{
+  "test": "5-fold stratified cross-validation, 200 hand-labelled headlines",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "scores": {
+    "baseline_majority": {
+      "accuracy": 0.72,
+      "macro_f1": 0.167
+    },
+    "baseline_tfidf_logreg": {
+      "accuracy": 0.725,
+      "macro_f1": 0.308
+    },
+    "embeddings_logreg": {
+      "accuracy": 0.8,
+      "macro_f1": 0.602
+    }
+  },
+  "per_label_f1_embeddings_logreg": {
+    "not_conflict": 0.91,
+    "protest": 0.667,
+    "armed_violence": 0.654,
+    "threat_coercion": 0.24,
+    "diplomacy": 0.538
+  },
+  "label_counts": {
+    "not_conflict": 144,
+    "armed_violence": 22,
+    "threat_coercion": 14,
+    "diplomacy": 11,
+    "protest": 9
+  }
+}

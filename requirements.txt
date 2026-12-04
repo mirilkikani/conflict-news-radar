@@ -1,4 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 pandas
 requests
 python-dotenv
 pytest
+scikit-learn
+torch
+sentence-transformers
