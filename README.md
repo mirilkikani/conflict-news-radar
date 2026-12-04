@@ -43,9 +43,9 @@ missing because the API often answered "429 too many requests".
 200 randomly picked clean headlines, labelled by me with 5 labels (not_conflict, protest,
 armed_violence, threat_coercion, diplomacy) using the rules in
 [docs/LABELLING_GUIDE.md](docs/LABELLING_GUIDE.md). Tool: `python src\label_tool.py`.
-A second check (by Claude) flagged 19 of the first 100 labels that broke the guide;
-I reviewed them and accepted the changes. Mix after 100: 70 not_conflict, 13 armed_violence,
-9 threat_coercion, 4 protest, 4 diplomacy.
+A second check (by Claude) flagged labels that broke the guide (19 of the first 100,
+36 of the second 100); I reviewed them and accepted the changes. Final mix of 200:
+144 not_conflict, 22 armed_violence, 14 threat_coercion, 11 diplomacy, 9 protest.
 
 ## Data
 Headlines: [The GDELT Project](https://www.gdeltproject.org/) (free, citation required).
