@@ -3,7 +3,7 @@
 A Python NLP project that reads public news headlines about conflicts, sorts them by
 event type, finds countries and actors, and builds a daily risk index per country.
 
-**Status:** work in progress (day 4: hand labels). No model results yet.
+**Status:** work in progress (day 6: classifier A).
 
 ## Planned steps
 1. Collect headlines from the GDELT Project
@@ -46,6 +46,23 @@ armed_violence, threat_coercion, diplomacy) using the rules in
 I labelled every headline myself; Claude cross-checked the labels against the guide,
 and I corrected the ones that broke a rule. Final mix of 200:
 144 not_conflict, 22 armed_violence, 14 threat_coercion, 11 diplomacy, 9 protest.
+
+## Classifier A: embeddings + Logistic Regression (day 6)
+Each headline becomes 384 numbers with `all-MiniLM-L6-v2` (small sentence-embedding model,
+runs on CPU); a Logistic Regression with balanced class weights learns the 5 labels.
+Tested with 5-fold stratified cross-validation on the 200 hand labels
+(every headline is predicted by a model that never saw it). `python src\classifier_a.py`
+
+| Model | Accuracy | Macro F1 |
+|---|---:|---:|
+| Always "not_conflict" (baseline) | 0.720 | 0.167 |
+| TF-IDF words + Logistic Regression | 0.725 | 0.308 |
+| **Embeddings + Logistic Regression** | **0.800** | **0.602** |
+
+Per-label F1 (embeddings): not_conflict 0.91, protest 0.67, armed_violence 0.65,
+diplomacy 0.54, threat_coercion 0.24. threat_coercion is the weakest: it is often
+confused with armed_violence and diplomacy. Protest and diplomacy have only 9 and 11
+examples, so their scores are uncertain.
 
 ## Data
 Headlines: [The GDELT Project](https://www.gdeltproject.org/) (free, citation required).
