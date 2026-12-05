@@ -3,7 +3,7 @@
 A Python NLP project that reads public news headlines about conflicts, sorts them by
 event type, finds countries and actors, and builds a daily risk index per country.
 
-**Status:** work in progress (day 8: countries and actors).
+**Status:** work in progress (day 9: severity score and daily risk index).
 
 ## Planned steps
 1. Collect headlines from the GDELT Project
@@ -116,6 +116,32 @@ Israel 183, Palestine 113, Saudi Arabia 81, Yemen 74. Top other actors: UN 33, N
 The United States is high partly because "Trump" is counted as the United States.
 Limits: a country is counted when it is named, also when it is the attacker and not the
 place of the event; some "actors" are noise (places like "Hormuz", section names).
+
+## Severity score and daily risk index (day 9)
+Each headline gets a severity score from 0 to 10: base points for its label (not_conflict 0,
+diplomacy 1, protest 2, threat_coercion 3, armed_violence 5) plus points for harm words
+(killed/dead +2, injured +1, 10+ dead +1, 100+ dead +1, heavy weapons +1 for attacks).
+The **daily country index** = that country's severity points per 100 headlines seen that day,
+so days with more or fewer downloaded headlines stay comparable. A headline that names
+several countries shares its points between them. `python src\risk_index.py`
+
+Final version with **Gemini labels for all 4,685 headlines** (`python src\label_all_gemini.py`,
+235 requests, 0 invalid answers after re-running the batches that got "503 busy"):
+- Gemini labels: 2,739 not_conflict, 690 armed_violence, 617 threat_coercion, 365 diplomacy,
+  274 protest. It agrees with classifier A on 75% of headlines.
+- 1,946 headlines with severity > 0; global index per day: median 145 points per 100 headlines
+  (min 65, max 207 on 21 Nov). 4 Nov and 15 Nov have fewer than 50 headlines (flagged).
+- Highest countries over the period: United States 15.1, Russia 10.5, Iran 10.2, Ukraine 9.6,
+  Israel 8.6, Poland 6.6, Palestine 6.1 (points per 100 headlines).
+- Highest single day: Poland on 7 Nov (52.8, the Kraków mass shooting: "At least 6 killed,
+  15 wounded in Poland shooting"), then the United States on 13, 10 and 18 Nov.
+- (With classifier A labels the top 7 countries are the same; order: US, Iran, Israel, Russia,
+  Ukraine, Poland, Palestine.)
+
+Limits: the score is a simple, hand-made rule, not a trained model; the index measures how
+much and how severe the news coverage is, not the real number of events; attacker and target
+countries both get points; label errors pass into the score (for example "South Africa
+crime stats: 581 women killed..." got severity 9 although it is crime statistics).
 
 ## Data
 Headlines: [The GDELT Project](https://www.gdeltproject.org/) (free, citation required).
