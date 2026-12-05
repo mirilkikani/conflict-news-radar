@@ -3,7 +3,7 @@
 A Python NLP project that reads public news headlines about conflicts, sorts them by
 event type, finds countries and actors, and builds a daily risk index per country.
 
-**Status:** work in progress (day 7: classifier A vs Gemini).
+**Status:** work in progress (day 8: countries and actors).
 
 ## Planned steps
 1. Collect headlines from the GDELT Project
@@ -94,6 +94,28 @@ Fairness notes: A is tested with 5-fold cross-validation, B needs no training. G
 prompt contains the same rules as my labelling guide, and some hard-case rules were written
 while labelling, which may favour B. The labels were cross-checked with another AI (Claude),
 which could make them closer to how language models judge.
+
+## Countries and actors (day 8)
+spaCy's small English model (`en_core_web_sm`) finds places, nationalities, organisations and
+people. It misses some places (it read "Kyiv" as a person), so a country word list
+(country names, nationalities like "Russian", capitals and big cities) is added.
+`python src\ner_countries.py`
+
+| Headlines with at least one country | spaCy only | spaCy + country list |
+|---|---:|---:|
+| All 4,685 headlines | 38% | 52% |
+| 1,690 conflict headlines (model A) | 68% | 81% |
+
+Hand check of 30 random conflict headlines (same 30 before and after):
+first version 14/30 fully correct (47%); after adding nationalities, cities, US states and
+leaders (Trump -> United States, Putin -> Russia) 24/30 fully correct (80%), 4 partly, 2 wrong.
+My first check was also stricter than the rule; the rule is now printed in the tool.
+
+Top countries in conflict headlines: United States 415, Iran 282, Russia 250, Ukraine 230,
+Israel 183, Palestine 113, Saudi Arabia 81, Yemen 74. Top other actors: UN 33, NATO 16, EU 15.
+The United States is high partly because "Trump" is counted as the United States.
+Limits: a country is counted when it is named, also when it is the attacker and not the
+place of the event; some "actors" are noise (places like "Hormuz", section names).
 
 ## Data
 Headlines: [The GDELT Project](https://www.gdeltproject.org/) (free, citation required).
