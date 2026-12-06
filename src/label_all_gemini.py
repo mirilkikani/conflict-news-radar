@@ -34,9 +34,9 @@ def main() -> None:
     client = genai.Client(api_key=api_key)
 
     clean = pd.read_csv(CLEAN_FILE)
-    done = pd.read_csv(OUT_FILE) if OUT_FILE.exists() else pd.DataFrame(columns=["id", "label_b"])
+    done = pd.read_csv(OUT_FILE) if OUT_FILE.exists() else pd.DataFrame(columns=["url", "label_b"])
     done = done[done["label_b"] != "invalid"]
-    todo = clean[~clean["id"].isin(done["id"])]
+    todo = clean[~clean["url"].isin(done["url"])]   # keyed by URL: ids change when new data arrives
     n_req = -(-len(todo) // BATCH_SIZE)
     print(f"Model {model}. Done: {len(done)}, to do: {len(todo)} ({n_req} requests, "
           f"about {n_req * (WAIT_SECONDS + 3) / 60:.0f} minutes)")
@@ -56,7 +56,7 @@ def main() -> None:
                 print("5 errors in a row (daily limit or outage?). Stopping; run again later.")
                 break
             time.sleep(60)
-        rows += [{"id": i, "label_b": a} for i, a in zip(batch["id"], answer)]
+        rows += [{"url": u, "label_b": a} for u, a in zip(batch["url"], answer)]
         pd.DataFrame(rows).to_csv(OUT_FILE, index=False)
         if k % 10 == 0 or k == n_req:
             ok = sum(r["label_b"] != "invalid" for r in rows)
@@ -64,7 +64,8 @@ def main() -> None:
         time.sleep(WAIT_SECONDS)
 
     result = pd.DataFrame(rows)
-    missing = len(clean) - int((result["label_b"] != "invalid").sum())
+    labelled = set(result.loc[result["label_b"] != "invalid", "url"])
+    missing = int((~clean["url"].isin(labelled)).sum())
     print(f"\nFinished this run. Still missing: {missing}. "
           + ("All done - now run: python src\\risk_index.py" if missing == 0 else "Run this script again later."))
     print(result.loc[result["label_b"] != "invalid", "label_b"].value_counts().to_string())
