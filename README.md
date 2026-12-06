@@ -1,9 +1,13 @@
 # Conflict News Radar
 
+[![tests](https://github.com/mirilkikani/conflict-news-radar/actions/workflows/tests.yml/badge.svg)](https://github.com/mirilkikani/conflict-news-radar/actions/workflows/tests.yml)
+
+**Live dashboard:** https://conflict-news-radar.streamlit.app/
+
 A Python NLP project that reads public news headlines about conflicts, sorts them by
 event type, finds countries and actors, and builds a daily risk index per country.
 
-**Status:** work in progress (day 10: comparison with the GPR Index).
+**Status:** work in progress (day 12: tests and GitHub Actions). The dashboard is a snapshot of 3-29 Nov 2026.
 
 ## Planned steps
 1. Collect headlines from the GDELT Project
@@ -175,6 +179,16 @@ conflict-keyword headlines, and collect a longer period.
 GPR data: Caldara, D. and Iacoviello, M. (2022), "Measuring Geopolitical Risk," American
 Economic Review 112(4); downloaded from https://www.matteoiacoviello.com/gpr.htm on
 6 Dec 2026 (CC BY).
+
+## Tests (day 12)
+25 tests with `pytest` check the cleaning rules, the severity score, the country finder,
+the parsing of Gemini's answers and the result files the app needs. GitHub Actions runs
+them on every push and pull request (badge at the top). One test documents a known limit:
+"kills 500" (number after the verb) gets no extra points for the number of dead.
+```
+pip install -r requirements-dev.txt
+pytest -q
+```
 
 ## Data
 Headlines: [The GDELT Project](https://www.gdeltproject.org/) (free, citation required).

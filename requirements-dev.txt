@@ -1,0 +1,9 @@
+# Light set of packages for the tests (no torch, no models, no API keys).
+pandas
+requests
+python-dotenv
+pytest
+scikit-learn
+scipy
+pycountry
+spacy
