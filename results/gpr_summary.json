@@ -1,0 +1,54 @@
+{
+  "days": 24,
+  "days_50plus_headlines": 22,
+  "pairs": {
+    "our_global vs GPRD": {
+      "pearson_r": -0.39,
+      "pearson_p": 0.072,
+      "spearman_rho": -0.38,
+      "spearman_p": 0.081,
+      "weekend_adjusted_r": -0.15,
+      "weekend_adjusted_p": 0.514
+    },
+    "our_attacks vs GPRD_ACT": {
+      "pearson_r": -0.59,
+      "pearson_p": 0.004,
+      "spearman_rho": -0.61,
+      "spearman_p": 0.003,
+      "weekend_adjusted_r": -0.44,
+      "weekend_adjusted_p": 0.041
+    },
+    "our_threats vs GPRD_THREAT": {
+      "pearson_r": 0.21,
+      "pearson_p": 0.351,
+      "spearman_rho": 0.1,
+      "spearman_p": 0.647,
+      "weekend_adjusted_r": 0.1,
+      "weekend_adjusted_p": 0.661
+    }
+  },
+  "weekday_vs_weekend_means": {
+    "False": {
+      "our_global": 135.0,
+      "our_attacks": 74.2,
+      "GPRD": 175.8,
+      "GPRD_ACT": 163.2
+    },
+    "True": {
+      "our_global": 169.3,
+      "our_attacks": 112.3,
+      "GPRD": 125.1,
+      "GPRD_ACT": 101.8
+    }
+  },
+  "top3_days_ours": [
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-07"
+  ],
+  "top3_days_gpr": [
+    "2026-11-18",
+    "2026-11-19",
+    "2026-11-27"
+  ]
+}

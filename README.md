@@ -3,7 +3,7 @@
 A Python NLP project that reads public news headlines about conflicts, sorts them by
 event type, finds countries and actors, and builds a daily risk index per country.
 
-**Status:** work in progress (day 9: severity score and daily risk index).
+**Status:** work in progress (day 10: comparison with the GPR Index).
 
 ## Planned steps
 1. Collect headlines from the GDELT Project
@@ -142,6 +142,39 @@ Limits: the score is a simple, hand-made rule, not a trained model; the index me
 much and how severe the news coverage is, not the real number of events; attacker and target
 countries both get points; label errors pass into the score (for example "South Africa
 crime stats: 581 women killed..." got severity 9 although it is crime statistics).
+
+## Check against the Geopolitical Risk (GPR) Index (day 10)
+The daily GPR Index (Caldara and Iacoviello) counts articles about geopolitical tension in
+10 US, UK and Canadian newspapers. I compared it day by day with our index on the 22 days
+that have at least 50 headlines. `python src\compare_gpr.py`
+
+| Pair (22 days) | Pearson r | p | Weekend effect removed: r | p |
+|---|---:|---:|---:|---:|
+| Our global index vs GPRD | -0.39 | 0.072 | -0.15 | 0.514 |
+| Our attacks index vs GPRD_ACT (events) | -0.59 | 0.004 | -0.44 | 0.041 |
+| Our threats index vs GPRD_THREAT | 0.21 | 0.351 | 0.10 | 0.661 |
+
+**Result: our daily index does not follow the GPR Index; for attacks it even moves the
+other way.** Part of this is a weekend effect: GPR is about 30% lower at weekends
+(newspapers print less), while our attacks index is about 50% higher (weekday 74, weekend
+112). After removing that, the global and threat pairs show no relation and the attacks
+pair stays weakly negative. The top days also differ (ours: 21, 22 and 7 Nov; GPR: 18, 19
+and 27 Nov).
+
+Why, as far as I can tell:
+- Different sources: 10 printed newspapers vs. a sample of global online news from GDELT
+  (at most 250 per 12 hours, with missing windows).
+- Different meaning: GPR is the share of *all* articles that talk about geopolitical risk.
+  Our index is the severity of headlines *within* a conflict-keyword search, so it measures
+  how violent the conflict news is, not how much conflict news there is.
+- Only 22 days, so all of these numbers are uncertain.
+
+A possible fix: divide by the volume of all news (GDELT's timeline mode) instead of by the
+conflict-keyword headlines, and collect a longer period.
+
+GPR data: Caldara, D. and Iacoviello, M. (2022), "Measuring Geopolitical Risk," American
+Economic Review 112(4); downloaded from https://www.matteoiacoviello.com/gpr.htm on
+6 Dec 2026 (CC BY).
 
 ## Data
 Headlines: [The GDELT Project](https://www.gdeltproject.org/) (free, citation required).
