@@ -67,10 +67,13 @@ def main() -> None:
     if LABELS_B_FILE.exists():
         b = pd.read_csv(LABELS_B_FILE)
         b = b[b["label_b"] != "invalid"]
-        if df["id"].isin(b["id"]).all():
-            df = df.merge(b[["id", "label_b"]], on="id", how="left")
+        b = b.drop_duplicates("url")
+        if df["url"].isin(b["url"]).all():
+            df = df.merge(b[["url", "label_b"]], on="url", how="left")
             df["label"] = df["label_b"]
             source = "Gemini zero-shot"
+        else:
+            print(f"Gemini labels missing for {(~df['url'].isin(b['url'])).sum()} headlines -> using classifier A")
     print(f"Labels used: {source}")
 
     df["severity"] = [severity(t, l) for t, l in zip(df["title"], df["label"])]
