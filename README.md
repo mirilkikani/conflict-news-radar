@@ -4,6 +4,8 @@
 
 **Live dashboard:** https://conflict-news-radar.streamlit.app/
 
+![Conflict News Radar dashboard: country ranking by severity points](docs/app_screenshot.png)
+
 **Question:** can a small Python NLP pipeline turn public news headlines into a useful
 daily risk signal per country, and how well does it hold up when checked by hand and
 against an official index?
