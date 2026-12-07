@@ -1,7 +1,13 @@
 .venv/
 .env
-data/raw/
-data/processed/
 __pycache__/
 .pytest_cache/
 .streamlit/secrets.toml
+
+# Raw and processed data stay local, except what the daily robot needs to remember:
+# the saved news windows (headlines + links, GDELT allows sharing with citation)
+# and Gemini's labels (so old headlines are not sent to Gemini again).
+data/raw/*
+!data/raw/windows/
+data/processed/*
+!data/processed/labels_b_all.csv

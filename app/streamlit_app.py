@@ -17,7 +17,7 @@ LABEL_NAMES = {"armed_violence": "Armed violence", "threat_coercion": "Threat / 
 st.set_page_config(page_title="Conflict News Radar", page_icon="📡", layout="wide")
 
 
-@st.cache_data
+@st.cache_data(ttl=3600)   # reload new data at most every hour
 def load():
     country = pd.read_csv(RESULTS / "daily_country_index.csv", parse_dates=["date"])
     glob = pd.read_csv(RESULTS / "daily_global_index.csv", parse_dates=["date"])
@@ -123,6 +123,7 @@ st.caption("Macro F1 treats all 5 labels equally, so a model cannot look good by
 
 # ---------- GPR check ----------
 st.header("Check: does it match the Geopolitical Risk (GPR) Index?")
+st.caption("This check uses the first month of data (3-29 Nov 2026); it is not part of the daily update.")
 pairs = gpr_sum["pairs"]
 st.markdown(
     f"**No.** Over {gpr_sum['days_50plus_headlines']} days, our global index and the daily GPR index "
@@ -147,7 +148,7 @@ st.altair_chart(
 # ---------- Limits + footer ----------
 with st.expander("Known limits"):
     st.markdown(
-        "- About 1 month of data with gaps (the news API often answered '429 too many requests').\n"
+        "- The data updates daily since 8 Dec 2026; some days have gaps (the news API often answered '429 too many requests').\n"
         "- Only English headlines; the source country is the publisher's, not the event's.\n"
         "- The severity score is a simple hand-made rule; label errors pass into it.\n"
         "- Attacker and target countries both get points.\n"
