@@ -14,7 +14,8 @@ The radar reads public news headlines about conflict, sorts each one into an eve
 finds the countries and actors named, gives it a severity score from 0 to 10, and builds a
 daily risk index per country, shown in a Streamlit dashboard.
 
-> The dashboard is a snapshot of 3-29 Nov 2026. `python src\update_all.py` refreshes it.
+> The numbers in this README are the first month (3-29 Nov 2026). The dashboard updates itself
+> every morning with GitHub Actions (see "Daily update" below).
 
 ## Results in short
 | What | Result |
@@ -145,7 +146,15 @@ Fix for a next version: divide by the volume of all news (GDELT timeline mode) a
 - The severity score is a simple hand-made rule; attacker and target both get points.
 - Only 200 hand labels; protest (9) and diplomacy (11) scores are uncertain.
 - The index measures news coverage, not real event counts.
-- The dashboard is a snapshot until `update_all.py` is run again.
+- The GPR comparison and model scores are from the first month and are not recomputed daily.
+
+## Daily update (GitHub Actions)
+`.github/workflows/daily_update.yml` runs every morning at 06:15 (German time) on GitHub's servers:
+it downloads the last 3 days of headlines (only missing windows), cleans them, labels new headlines
+with Gemini (falls back to classifier A if Gemini is busy), finds countries, scores them and commits
+the new result files. Streamlit then shows the new data. The saved news windows and Gemini's labels are
+kept in the repository so each run only does new work. The Gemini key is a GitHub secret, never in the code.
+The news API may refuse some requests (429); missing windows are tried again the next day.
 
 ## Run it yourself
 ```
@@ -176,7 +185,8 @@ data/labels/                200 hand labels + the fixed sample
 docs/                       data notes, labelling guide, cleaning counts
 results/                    scores, indexes, checks (small CSV/JSON)
 tests/                      25 pytest tests
-.github/workflows/tests.yml GitHub Actions
+.github/workflows/tests.yml GitHub Actions: tests
+.github/workflows/daily_update.yml GitHub Actions: daily data update
 ```
 
 ## Tools

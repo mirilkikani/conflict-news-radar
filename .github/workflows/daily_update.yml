@@ -1,0 +1,42 @@
+name: daily update
+
+on:
+  schedule:
+    - cron: "15 5 * * *"     # every day 05:15 UTC = 06:15 in Germany (winter time)
+  workflow_dispatch:          # "Run workflow" button for manual runs
+
+permissions:
+  contents: write             # the robot commits the new results
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+      - name: Install packages
+        run: pip install -r requirements.txt
+      - name: Update the radar (last 3 days of news)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+        run: python src/update_all.py --days 3
+      - name: Save new results
+        run: |
+          git config user.name "conflict-radar-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add results data/raw/windows data/processed/labels_b_all.csv
+          if git diff --cached --quiet; then
+            echo "No new data today."
+          else
+            git commit -m "Daily data update $(date -u +%Y-%m-%d)"
+            git push
+          fi
