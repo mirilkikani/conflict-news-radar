@@ -29,3 +29,15 @@ def test_score_is_capped_at_ten():
 def test_known_limit_number_after_kills_is_not_counted():
     # "kills 500" (number after the verb) gets no extra points for the number of dead.
     assert severity("Missile attack kills 500", "armed_violence") == 8
+
+
+def test_gemini_label_used_where_available_else_classifier_a(tmp_path, monkeypatch):
+    import pandas as pd
+    import risk_index
+    labels_b = tmp_path / "labels_b_all.csv"
+    pd.DataFrame({"url": ["u1", "u2"], "label_b": ["protest", "invalid"]}).to_csv(labels_b, index=False)
+    monkeypatch.setattr(risk_index, "LABELS_B_FILE", labels_b)
+    df = pd.DataFrame({"url": ["u1", "u2", "u3"], "label_a": ["not_conflict"] * 3})
+    out = risk_index.choose_labels(df)
+    assert out["label"].tolist() == ["protest", "not_conflict", "not_conflict"]
+    assert out["label_source"].tolist() == ["gemini", "classifier_a", "classifier_a"]
