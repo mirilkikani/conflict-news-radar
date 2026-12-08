@@ -2,8 +2,8 @@
 
 Run:  python src\\risk_index.py
 
-Labels used: Gemini labels for all headlines if data/processed/labels_b_all.csv is
-complete (made by src/label_all_gemini.py), otherwise classifier A's labels.
+Labels: Gemini's label for every headline that has one (data/processed/labels_b_all.csv),
+classifier A's label for the rest (new headlines Gemini could not label yet).
 
 Severity (0-10) of one headline = base points for its label
   not_conflict 0, diplomacy 1, protest 2, threat_coercion 3, armed_violence 5
@@ -60,21 +60,26 @@ def severity(title: str, label: str) -> int:
     return min(score, 10)
 
 
-def main() -> None:
-    df = pd.read_csv(NER_FILE)
+def choose_labels(df: pd.DataFrame) -> pd.DataFrame:
+    """Use Gemini's label where it exists, otherwise classifier A's label (per headline)."""
+    df = df.copy()
     df["label"] = df["label_a"]
-    source = "classifier A (embeddings + Logistic Regression)"
+    df["label_source"] = "classifier_a"
     if LABELS_B_FILE.exists():
         b = pd.read_csv(LABELS_B_FILE)
-        b = b[b["label_b"] != "invalid"]
-        b = b.drop_duplicates("url")
-        if df["url"].isin(b["url"]).all():
-            df = df.merge(b[["url", "label_b"]], on="url", how="left")
-            df["label"] = df["label_b"]
-            source = "Gemini zero-shot"
-        else:
-            print(f"Gemini labels missing for {(~df['url'].isin(b['url'])).sum()} headlines -> using classifier A")
-    print(f"Labels used: {source}")
+        b = b[b["label_b"] != "invalid"].drop_duplicates("url")
+        df = df.merge(b[["url", "label_b"]], on="url", how="left")
+        has_b = df["label_b"].notna()
+        df.loc[has_b, "label"] = df.loc[has_b, "label_b"]
+        df.loc[has_b, "label_source"] = "gemini"
+    counts = df["label_source"].value_counts()
+    print(f"Labels used: Gemini for {counts.get('gemini', 0)} headlines, "
+          f"classifier A for {counts.get('classifier_a', 0)} (Gemini missing or busy)")
+    return df
+
+
+def main() -> None:
+    df = choose_labels(pd.read_csv(NER_FILE))
 
     df["severity"] = [severity(t, l) for t, l in zip(df["title"], df["label"])]
     df["countries"] = df["countries"].fillna("")
