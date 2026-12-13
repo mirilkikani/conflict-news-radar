@@ -170,7 +170,9 @@ pytest -q                       # tests (light set: pip install -r requirements-
 
 ## Project structure
 ```
-app/streamlit_app.py        dashboard (reads results/ only)
+app/streamlit_app.py        dashboard start file with the page menu (reads results/ only)
+app/common.py               shared data loading, colours and page style
+app/views/                  pages: overview, country passport, headlines, how it works
 src/fetch_gdelt.py          download headlines (resumable, handles 429)
 src/clean_headlines.py      cleaning with counts
 src/label_tool.py           hand labelling in the terminal
@@ -180,7 +182,7 @@ src/label_all_gemini.py     Gemini labels for all headlines
 src/ner_countries.py        spaCy NER + country list, hand check
 src/risk_index.py           severity score, daily country and global index
 src/compare_gpr.py          comparison with the GPR Index
-src/export_app_data.py      small table for the dashboard
+src/export_app_data.py      small tables for the dashboard (headlines, country totals for the map)
 src/update_all.py           runs every step in order
 data/labels/                200 hand labels + the fixed sample
 docs/                       data notes, labelling guide, cleaning counts

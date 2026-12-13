@@ -29,3 +29,10 @@ def test_app_tables_have_the_needed_columns():
     assert {"date", "title", "url", "label", "severity", "countries"} <= set(heads.columns)
     assert heads["severity"].between(1, 10).all()
     assert (country["index"] >= 0).all()
+
+
+def test_country_totals_have_map_codes():
+    totals = pd.read_csv(RESULTS / "country_totals.csv")
+    assert {"country", "points", "headlines", "iso_num"} <= set(totals.columns)
+    assert totals["points"].is_monotonic_decreasing
+    assert totals["iso_num"].notna().mean() > 0.9
