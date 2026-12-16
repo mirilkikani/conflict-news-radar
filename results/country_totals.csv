@@ -1,71 +1,71 @@
 country,points,headlines,iso_num
-United States,15.68,524,840
-Iran,9.82,299,364
-Russia,9.75,278,643
-Ukraine,9.17,264,804
-Israel,8.42,198,376
-Palestine,6.01,126,275
-Poland,5.77,59,616
-Yemen,4.97,88,887
-Saudi Arabia,4.47,94,682
-Pakistan,4.13,61,586
-India,2.18,63,356
-Colombia,2.16,19,170
-Sudan,1.78,22,729
-Nigeria,1.77,21,566
-United Kingdom,1.72,46,826
-China,1.65,73,156
-Australia,1.61,26,36
-France,1.45,42,250
-Libya,1.41,35,434
-Lebanon,1.34,36,422
-Mexico,1.31,24,484
-Afghanistan,1.19,17,4
-Myanmar,1.06,17,104
-Kuwait,0.92,19,414
-Syria,0.92,19,760
-Bangladesh,0.86,17,50
-Bahrain,0.75,18,48
-Niger,0.73,7,562
-Haiti,0.73,14,332
-Iraq,0.69,18,368
-North Korea,0.68,22,408
-United Arab Emirates,0.64,22,784
-Italy,0.62,17,380
-Canada,0.61,18,124
+United States,15.76,531,840
+Iran,9.75,301,364
+Russia,9.68,282,643
+Ukraine,9.12,267,804
+Israel,8.47,200,376
+Palestine,5.92,125,275
+Poland,5.7,59,616
+Yemen,5.08,91,887
+Saudi Arabia,4.58,97,682
+Pakistan,4.25,63,586
+India,2.16,63,356
+Colombia,2.14,19,170
+Sudan,1.76,22,729
+Nigeria,1.75,21,566
+United Kingdom,1.7,46,826
+China,1.64,74,156
+Australia,1.59,26,36
+France,1.44,42,250
+Libya,1.36,35,434
+Lebanon,1.32,36,422
+Mexico,1.3,24,484
+Afghanistan,1.22,18,4
+Myanmar,1.05,17,104
+Syria,0.95,20,760
+Kuwait,0.91,19,414
+Bangladesh,0.85,17,50
+Bahrain,0.74,18,48
+Iraq,0.74,19,368
+Haiti,0.72,14,332
+Niger,0.72,7,562
+North Korea,0.67,22,408
+United Arab Emirates,0.63,22,784
+Italy,0.61,17,380
+Canada,0.6,18,124
 Ethiopia,0.44,5,231
-Japan,0.42,15,392
-Dominican Republic,0.42,12,214
 Finland,0.42,10,246
+Japan,0.41,15,392
+Dominican Republic,0.41,12,214
 Turkey,0.34,14,792
 Taiwan,0.3,8,158
-Germany,0.3,11,276
+Germany,0.3,12,276
 Netherlands,0.28,15,528
 Cuba,0.27,13,192
-Switzerland,0.27,11,756
+Switzerland,0.26,11,756
 Congo,0.26,4,178
 Sri Lanka,0.25,6,144
 Qatar,0.24,18,634
-Oman,0.24,7,512
-Ireland,0.23,6,372
+Oman,0.23,7,512
+Ireland,0.22,6,372
 Albania,0.22,5,8
 Somalia,0.21,6,706
 Guatemala,0.21,5,320
-Indonesia,0.21,4,360
-Jordan,0.21,5,400
+Indonesia,0.2,4,360
 Serbia,0.2,3,688
+Jordan,0.2,5,400
 South Korea,0.19,9,410
-Uganda,0.17,3,800
-Brazil,0.17,3,76
+Costa Rica,0.17,6,188
 El Salvador,0.16,7,222
+Uganda,0.16,3,800
+Brazil,0.16,3,76
 Venezuela,0.15,6,862
 Hong Kong,0.14,3,344
 Bulgaria,0.13,2,100
-Costa Rica,0.12,5,188
 Nepal,0.12,3,524
-South Sudan,0.12,3,728
-Denmark,0.11,4,208
 Rwanda,0.11,2,646
+Denmark,0.11,4,208
+South Sudan,0.11,3,728
 Puerto Rico,0.11,3,630
 Argentina,0.1,3,32
 Malaysia,0.1,3,458
@@ -80,21 +80,21 @@ Spain,0.08,3,724
 DR Congo,0.08,2,180
 Belgium,0.07,3,56
 Madagascar,0.07,2,450
-Zimbabwe,0.06,1,716
-Togo,0.06,1,768
-Portugal,0.06,1,620
 Vietnam,0.06,1,704
-Latvia,0.06,1,428
-Guadeloupe,0.06,1,312
-Kenya,0.06,2,404
-Paraguay,0.06,1,600
-Ecuador,0.06,1,218
-Cabo Verde,0.06,1,132
-Egypt,0.05,2,818
-Botswana,0.05,1,72
-San Marino,0.05,1,674
-Kazakhstan,0.05,1,398
+Zimbabwe,0.05,1,716
 Thailand,0.05,4,764
+Togo,0.05,1,768
+Portugal,0.05,1,620
+Kenya,0.05,2,404
+San Marino,0.05,1,674
+Paraguay,0.05,1,600
+Cabo Verde,0.05,1,132
+Egypt,0.05,2,818
+Guadeloupe,0.05,1,312
+Botswana,0.05,1,72
+Kazakhstan,0.05,1,398
+Ecuador,0.05,1,218
+Latvia,0.05,1,428
 Chile,0.04,1,152
 Tunisia,0.04,1,788
 Nicaragua,0.03,1,558
