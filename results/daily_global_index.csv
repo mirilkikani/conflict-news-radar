@@ -21,7 +21,7 @@ date,headlines,severity,global_index,low_coverage
 2026-11-25,305,435,142.6,False
 2026-11-26,299,421,140.8,False
 2026-11-27,334,492,147.3,False
-2026-11-28,322,562,174.5,False
+2026-11-28,322,560,173.9,False
 2026-11-29,137,228,166.4,False
 2026-12-05,133,301,226.3,False
 2026-12-06,91,207,227.5,False
@@ -36,3 +36,4 @@ date,headlines,severity,global_index,low_coverage
 2026-12-16,140,154,110.0,False
 2026-12-17,56,77,137.5,False
 2026-12-19,66,45,68.2,False
+2026-12-20,33,78,236.4,True

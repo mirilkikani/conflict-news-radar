@@ -1,26 +1,26 @@
 {
-  "headlines": 5798,
-  "conflict_headlines_model_a": 2129,
-  "with_country_spacy_only_all": 0.38,
-  "with_country_spacy_plus_list_all": 0.522,
+  "headlines": 5831,
+  "conflict_headlines_model_a": 2148,
+  "with_country_spacy_only_all": 0.381,
+  "with_country_spacy_plus_list_all": 0.523,
   "with_country_spacy_only_conflict": 0.666,
   "with_country_spacy_plus_list_conflict": 0.801,
   "top_countries_conflict": {
-    "United States": 523,
+    "United States": 524,
     "Iran": 320,
-    "Russia": 307,
-    "Ukraine": 289,
-    "Israel": 225,
-    "Palestine": 129,
+    "Russia": 309,
+    "Ukraine": 291,
+    "Israel": 231,
+    "Palestine": 130,
     "Saudi Arabia": 98,
     "Yemen": 91,
     "China": 71,
     "Poland": 70,
-    "Pakistan": 57,
+    "Pakistan": 60,
     "United Kingdom": 53,
-    "India": 41,
-    "Lebanon": 37,
-    "France": 36
+    "India": 44,
+    "Lebanon": 38,
+    "France": 37
   },
   "top_actors_conflict": {
     "UN": 41,
@@ -36,7 +36,7 @@
     "Kushner": 7,
     "Democrats": 6,
     "Aramco": 6,
-    "Army": 6,
-    "DWP": 6
+    "Congress": 6,
+    "Army": 6
   }
 }
