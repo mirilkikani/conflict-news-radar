@@ -30,6 +30,7 @@ jobs:
           GEMINI_MODEL: gemini-3.5-flash-lite
         run: python src/update_all.py --days 3
       - name: Save new results
+        id: save
         run: |
           git config user.name "conflict-radar-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -39,4 +40,17 @@ jobs:
           else
             git commit -m "Daily data update $(date -u +%Y-%m-%d)"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Rebuild the portfolio site
+        if: steps.save.outputs.changed == 'true'
+        env:
+          DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}   # secret link, never in the code
+        run: |
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "No deploy hook set, skipping."
+            exit 0
+          fi
+          sleep 330   # GitHub serves the old CSV files for up to 5 minutes after a push
+          curl -fsS -X POST -o /dev/null "$DEPLOY_HOOK"
+          echo "Portfolio rebuild started."
