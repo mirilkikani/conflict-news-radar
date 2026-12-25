@@ -1,0 +1,25 @@
+name: keep dashboard awake
+
+on:
+  schedule:
+    - cron: "43 */6 * * *"     # every 6 hours (UTC); the free app sleeps after 12 h without visitors
+  workflow_dispatch:            # also allows a manual run from the Actions tab
+
+permissions:
+  contents: read                # this job changes nothing in the repo
+
+jobs:
+  visit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Open the dashboard (and wake it up if needed)
+        run: python scripts/keep_awake.py https://conflict-news-radar.streamlit.app
