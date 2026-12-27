@@ -21,7 +21,7 @@ page = st.navigation([
 page.run()
 
 st.markdown(
-    "<div class='foot'>Made by Miril Kikani. Code and method on "
+    "<div class='foot'>Made by <a href='https://www.mirilkikani.com' target='_blank' rel='noopener' style='color:inherit;text-decoration:underline'>Miril Kikani</a>. Code and method on "
     "<a href='https://github.com/mirilkikani/conflict-news-radar' target='_blank' rel='noopener'>GitHub</a>, "
     "contact on <a href='https://www.linkedin.com/in/mirilkikani' target='_blank' rel='noopener'>LinkedIn</a>.<br>"
     "Headlines and links from <a href='https://www.gdeltproject.org/' target='_blank' rel='noopener'>The GDELT Project</a>. "
