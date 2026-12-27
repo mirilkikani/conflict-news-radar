@@ -1,43 +1,43 @@
 country,points,headlines,iso_num
-United States,15.83,626,840
-Russia,9.71,345,643
-Israel,9.69,268,376
-Iran,9.29,337,364
-Ukraine,8.8,323,804
-Palestine,6.24,154,275
-Pakistan,5.08,84,586
-Poland,4.85,60,616
-Yemen,4.58,98,887
-Saudi Arabia,4.25,107,682
-India,2.49,81,356
-Colombia,1.99,22,170
-United Kingdom,1.74,55,826
-Sudan,1.73,24,729
+United States,15.71,627,840
+Israel,9.69,269,376
+Russia,9.67,346,643
+Iran,9.25,339,364
+Ukraine,8.92,326,804
+Palestine,6.26,155,275
+Pakistan,5.05,84,586
+Poland,4.83,60,616
+Yemen,4.55,98,887
+Saudi Arabia,4.23,107,682
+India,2.47,81,356
+Colombia,1.98,22,170
+United Kingdom,1.73,55,826
+Sudan,1.72,24,729
 Nigeria,1.65,24,566
-Australia,1.61,33,36
-Lebanon,1.56,50,422
-China,1.53,82,156
-France,1.42,52,250
-Afghanistan,1.28,24,4
+Australia,1.6,33,36
+Lebanon,1.55,50,422
+China,1.53,83,156
+France,1.43,54,250
+Afghanistan,1.27,24,4
 Libya,1.19,36,434
-Syria,1.06,28,760
-Mexico,1.05,23,484
-Kuwait,0.95,23,414
+Syria,1.1,29,760
+Mexico,1.04,23,484
+Kuwait,0.94,23,414
 Myanmar,0.88,17,104
-Bangladesh,0.84,19,50
+Bangladesh,0.83,19,50
 Iraq,0.82,24,368
-Niger,0.72,8,562
+Niger,0.71,8,562
 Bahrain,0.65,19,48
-Cuba,0.61,32,192
+Cuba,0.62,34,192
 Haiti,0.6,14,332
 North Korea,0.6,25,408
 United Arab Emirates,0.58,24,784
 Canada,0.57,21,124
 Finland,0.54,14,246
 Italy,0.51,17,380
-Japan,0.42,18,392
-Jordan,0.41,9,400
-Serbia,0.37,7,688
+Japan,0.47,19,392
+Serbia,0.46,9,688
+Jordan,0.4,9,400
 Ethiopia,0.37,5,231
 Turkey,0.36,15,792
 Dominican Republic,0.35,12,214
@@ -45,10 +45,10 @@ Congo,0.33,6,178
 Germany,0.32,15,276
 Oman,0.29,9,512
 Somalia,0.27,8,706
-Qatar,0.27,20,634
+Qatar,0.26,20,634
 South Korea,0.26,14,410
 Taiwan,0.25,8,158
-Netherlands,0.24,15,528
+Netherlands,0.23,15,528
 Albania,0.22,6,8
 Switzerland,0.22,11,756
 Ireland,0.21,7,372
@@ -61,7 +61,7 @@ Indonesia,0.17,4,360
 Uganda,0.14,3,800
 Brazil,0.14,3,76
 Venezuela,0.13,6,862
-Hong Kong,0.12,3,344
+Hong Kong,0.11,3,344
 Bulgaria,0.11,2,100
 South Sudan,0.1,3,728
 Cameroon,0.1,2,120
