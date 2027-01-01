@@ -67,10 +67,10 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-27,Bangladesh,1.57,2.33,255,False
 2026-12-29,Bangladesh,0.58,2.13,257,False
 2026-12-30,Bangladesh,1.42,2.23,318,False
-2026-12-31,Bangladesh,0.45,2.17,224,False
+2026-12-31,Bangladesh,0.33,2.15,302,False
 2026-12-10,Belarus,0.64,0.64,78,False
 2026-12-17,Belarus,0.45,0.55,56,False
-2026-12-31,Belarus,0.15,0.41,224,False
+2026-12-31,Belarus,0.11,0.4,302,False
 2026-11-24,Belgium,0.7,0.7,286,False
 2026-11-25,Belgium,0.11,0.4,305,False
 2026-11-27,Belgium,0.5,0.44,334,False
@@ -108,7 +108,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-22,Canada,0.56,1.45,180,False
 2026-12-29,Canada,0.97,1.54,257,False
 2026-12-30,Canada,0.31,1.21,318,False
-2026-12-31,Canada,0.15,0.84,224,False
+2026-12-31,Canada,0.11,0.83,302,False
+2026-11-14,Chile,2.7,2.7,74,False
 2026-11-05,China,0.7,0.7,142,False
 2026-11-06,China,1.23,0.96,149,False
 2026-11-07,China,1.62,1.18,339,False
@@ -124,13 +125,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-21,China,0.83,2.28,160,False
 2026-11-22,China,2.18,2.43,252,False
 2026-11-23,China,0.9,1.85,166,False
-2026-11-24,China,1.92,2.01,286,False
-2026-11-25,China,2.46,1.79,305,False
-2026-11-26,China,2.84,1.81,299,False
-2026-11-27,China,0.81,1.71,334,False
-2026-11-28,China,0.93,1.72,322,False
-2026-12-07,China,3.26,1.87,46,True
-2026-12-08,China,4.38,2.37,80,False
+2026-11-24,China,2.8,2.13,286,False
+2026-11-25,China,2.46,1.92,305,False
+2026-11-26,China,2.84,1.93,299,False
+2026-11-27,China,0.81,1.83,334,False
+2026-11-28,China,0.93,1.85,322,False
+2026-12-07,China,3.26,2.0,46,True
+2026-12-08,China,4.38,2.5,80,False
 2026-12-09,China,1.59,2.32,157,False
 2026-12-10,China,2.78,2.37,78,False
 2026-12-12,China,4.44,2.6,45,True
@@ -146,7 +147,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,China,0.24,1.42,187,False
 2026-12-29,China,1.3,1.55,257,False
 2026-12-30,China,1.65,1.24,318,False
-2026-12-31,China,3.27,1.33,224,False
+2026-12-31,China,2.59,1.23,302,False
 2026-11-07,Colombia,4.72,4.72,339,False
 2026-11-08,Colombia,1.71,3.22,292,False
 2026-11-19,Colombia,3.47,3.3,144,False
@@ -160,14 +161,15 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-13,Colombia,9.47,5.62,95,False
 2026-12-14,Colombia,17.91,7.28,67,False
 2026-12-20,Colombia,0.32,6.29,105,False
-2026-12-31,Colombia,3.57,6.47,224,False
+2026-12-31,Colombia,5.3,6.72,302,False
 2026-11-20,Congo,1.68,1.68,297,False
 2026-11-25,Congo,1.37,1.52,305,False
 2026-11-27,Congo,1.5,1.52,334,False
 2026-12-20,Congo,4.76,2.33,105,False
 2026-12-22,Congo,1.39,2.14,180,False
+2026-12-31,Congo,0.33,1.84,302,False
 2026-11-27,Costa Rica,0.9,0.9,334,False
-2026-11-28,Costa Rica,1.09,1.0,322,False
+2026-11-28,Costa Rica,2.02,1.46,322,False
 2026-11-05,Cuba,0.7,0.7,142,False
 2026-11-06,Cuba,1.23,0.96,149,False
 2026-11-07,Cuba,0.29,0.74,339,False
@@ -190,7 +192,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,Cuba,65.48,14.88,187,False
 2026-12-29,Cuba,56.81,22.64,257,False
 2026-12-30,Cuba,29.09,26.0,318,False
-2026-12-31,Cuba,15.62,27.99,224,False
+2026-12-31,Cuba,15.07,27.91,302,False
+2027-01-01,Cuba,28.87,31.67,71,False
 2026-11-25,DR Congo,1.37,1.37,305,False
 2026-12-22,DR Congo,1.39,1.38,180,False
 2026-11-11,Denmark,0.22,0.22,224,False
@@ -206,12 +209,12 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-10,Ecuador,3.85,3.85,78,False
 2026-11-22,Egypt,0.99,0.99,252,False
 2026-11-24,Egypt,0.12,0.55,286,False
-2026-12-31,Egypt,0.78,0.63,224,False
+2026-12-31,Egypt,0.58,0.56,302,False
 2026-11-10,El Salvador,0.39,0.39,259,False
 2026-11-18,El Salvador,0.77,0.58,65,False
-2026-11-20,El Salvador,0.84,0.67,297,False
-2026-11-25,El Salvador,0.16,0.54,305,False
-2026-11-28,El Salvador,0.47,0.53,322,False
+2026-11-20,El Salvador,1.68,0.95,297,False
+2026-11-25,El Salvador,0.16,0.75,305,False
+2026-11-28,El Salvador,0.47,0.69,322,False
 2026-11-20,Estonia,1.01,1.01,297,False
 2026-11-23,Estonia,1.1,1.06,166,False
 2026-12-05,Estonia,0.38,0.83,133,False
@@ -223,7 +226,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-26,Ethiopia,14.0,4.65,25,True
 2026-12-27,Ethiopia,0.98,4.13,255,False
 2026-12-30,Ethiopia,0.68,3.77,318,False
-2026-12-31,Ethiopia,1.79,3.73,224,False
+2026-12-31,Ethiopia,1.32,3.66,302,False
 2026-11-27,Fiji,0.3,0.3,334,False
 2026-11-06,Finland,1.01,1.01,149,False
 2026-11-07,Finland,0.29,0.65,339,False
@@ -240,13 +243,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-07,France,1.18,4.13,339,False
 2026-11-08,France,1.71,3.65,292,False
 2026-11-09,France,1.71,3.32,161,False
-2026-11-10,France,2.32,3.18,259,False
-2026-11-11,France,2.46,2.93,224,False
-2026-11-13,France,1.77,1.98,94,False
-2026-11-14,France,2.7,1.98,74,False
-2026-11-20,France,0.67,1.91,297,False
-2026-11-21,France,4.38,2.29,160,False
-2026-11-22,France,2.38,2.38,252,False
+2026-11-10,France,2.9,3.26,259,False
+2026-11-11,France,2.46,3.01,224,False
+2026-11-13,France,1.77,2.06,94,False
+2026-11-14,France,2.7,2.06,74,False
+2026-11-20,France,0.67,1.99,297,False
+2026-11-21,France,4.38,2.37,160,False
+2026-11-22,France,2.38,2.47,252,False
 2026-11-23,France,2.41,2.4,166,False
 2026-11-25,France,0.41,2.1,305,False
 2026-11-28,France,1.55,2.07,322,False
@@ -260,7 +263,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-27,France,1.18,1.78,255,False
 2026-12-28,France,0.11,1.61,187,False
 2026-12-29,France,0.26,1.31,257,False
-2026-12-31,France,0.15,1.06,224,False
+2026-12-31,France,0.11,1.05,302,False
 2026-11-08,Germany,0.68,0.68,292,False
 2026-11-09,Germany,0.62,0.65,161,False
 2026-11-10,Germany,0.19,0.5,259,False
@@ -293,13 +296,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-11,Haiti,3.57,1.43,224,False
 2026-11-18,Haiti,0.77,1.27,65,False
 2026-11-19,Haiti,3.47,1.71,144,False
-2026-11-20,Haiti,3.54,2.01,297,False
-2026-11-21,Haiti,3.12,2.17,160,False
-2026-11-25,Haiti,0.16,2.15,305,False
-2026-11-28,Haiti,0.47,2.16,322,False
-2026-12-09,Haiti,1.27,1.83,157,False
-2026-12-13,Haiti,2.11,2.02,95,False
-2026-12-24,Haiti,1.35,1.72,148,False
+2026-11-20,Haiti,4.38,2.15,297,False
+2026-11-21,Haiti,3.12,2.29,160,False
+2026-11-25,Haiti,0.16,2.27,305,False
+2026-11-28,Haiti,0.47,2.28,322,False
+2026-12-09,Haiti,1.27,1.95,157,False
+2026-12-13,Haiti,2.11,2.14,95,False
+2026-12-24,Haiti,1.35,1.84,148,False
 2026-11-20,Honduras,0.51,0.51,297,False
 2026-11-04,Hong Kong,6.12,6.12,49,True
 2026-11-05,Hong Kong,2.11,4.12,142,False
@@ -339,7 +342,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-27,India,1.57,4.26,255,False
 2026-12-29,India,7.78,4.22,257,False
 2026-12-30,India,0.24,3.48,318,False
-2026-12-31,India,4.24,3.93,224,False
+2026-12-31,India,3.15,3.77,302,False
+2027-01-01,India,7.04,3.45,71,False
 2026-11-06,Indonesia,0.34,0.34,149,False
 2026-11-11,Indonesia,0.74,0.54,224,False
 2026-12-09,Indonesia,1.27,0.78,157,False
@@ -348,13 +352,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-04,Iran,16.33,17.64,49,True
 2026-11-05,Iran,9.27,14.85,142,False
 2026-11-06,Iran,6.66,12.8,149,False
-2026-11-07,Iran,8.85,12.01,339,False
-2026-11-08,Iran,10.64,11.78,292,False
-2026-11-09,Iran,12.78,11.93,161,False
-2026-11-10,Iran,16.02,11.51,259,False
-2026-11-11,Iran,9.97,10.6,224,False
-2026-11-13,Iran,9.57,10.64,94,False
-2026-11-14,Iran,4.28,10.3,74,False
+2026-11-07,Iran,8.55,11.95,339,False
+2026-11-08,Iran,10.64,11.73,292,False
+2026-11-09,Iran,12.78,11.88,161,False
+2026-11-10,Iran,16.02,11.46,259,False
+2026-11-11,Iran,9.97,10.56,224,False
+2026-11-13,Iran,9.57,10.6,94,False
+2026-11-14,Iran,4.28,10.26,74,False
 2026-11-15,Iran,20.42,11.95,40,True
 2026-11-18,Iran,21.54,13.51,65,False
 2026-11-19,Iran,14.58,13.77,144,False
@@ -362,13 +366,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-21,Iran,14.37,13.66,160,False
 2026-11-22,Iran,8.66,13.53,252,False
 2026-11-23,Iran,8.53,14.13,166,False
-2026-11-24,Iran,5.62,12.02,286,False
-2026-11-25,Iran,6.72,9.9,305,False
-2026-11-26,Iran,6.33,8.72,299,False
-2026-11-27,Iran,10.19,8.63,334,False
-2026-11-28,Iran,8.59,7.81,322,False
-2026-11-29,Iran,12.41,8.34,137,False
-2026-12-05,Iran,5.45,7.9,133,False
+2026-11-24,Iran,5.97,12.07,286,False
+2026-11-25,Iran,6.72,9.95,305,False
+2026-11-26,Iran,6.33,8.77,299,False
+2026-11-27,Iran,10.19,8.68,334,False
+2026-11-28,Iran,8.59,7.86,322,False
+2026-11-29,Iran,12.41,8.39,137,False
+2026-12-05,Iran,5.45,7.95,133,False
 2026-12-06,Iran,9.43,8.45,91,False
 2026-12-08,Iran,26.46,11.27,80,False
 2026-12-09,Iran,5.1,11.09,157,False
@@ -387,7 +391,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,Iran,3.21,6.39,187,False
 2026-12-29,Iran,0.65,5.31,257,False
 2026-12-30,Iran,3.75,4.2,318,False
-2026-12-31,Iran,11.68,5.08,224,False
+2026-12-31,Iran,13.63,5.36,302,False
+2027-01-01,Iran,13.15,6.48,71,False
 2026-11-09,Iraq,7.45,7.45,161,False
 2026-11-10,Iraq,2.32,4.88,259,False
 2026-11-19,Iraq,1.04,3.6,144,False
@@ -421,13 +426,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-14,Israel,19.82,8.57,74,False
 2026-11-15,Israel,12.5,10.25,40,True
 2026-11-18,Israel,1.54,8.64,65,False
-2026-11-19,Israel,5.56,8.1,144,False
-2026-11-20,Israel,7.01,8.66,297,False
-2026-11-21,Israel,10.1,9.7,160,False
-2026-11-22,Israel,11.9,9.78,252,False
-2026-11-23,Israel,12.65,8.75,166,False
-2026-11-24,Israel,5.77,7.79,286,False
-2026-11-25,Israel,9.67,8.95,305,False
+2026-11-19,Israel,6.25,8.2,144,False
+2026-11-20,Israel,7.01,8.76,297,False
+2026-11-21,Israel,10.1,9.8,160,False
+2026-11-22,Israel,11.9,9.87,252,False
+2026-11-23,Israel,12.65,8.85,166,False
+2026-11-24,Israel,5.77,7.89,286,False
+2026-11-25,Israel,9.67,9.05,305,False
 2026-11-26,Israel,12.63,9.96,299,False
 2026-11-27,Israel,3.29,9.43,334,False
 2026-11-28,Israel,24.15,11.44,322,False
@@ -454,7 +459,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,Israel,2.67,16.59,187,False
 2026-12-29,Israel,6.36,15.44,257,False
 2026-12-30,Israel,7.42,14.29,318,False
-2026-12-31,Israel,8.41,14.54,224,False
+2026-12-31,Israel,7.4,14.4,302,False
+2027-01-01,Israel,0.47,11.91,71,False
 2026-11-20,Italy,0.84,0.84,297,False
 2026-11-25,Italy,0.66,0.75,305,False
 2026-11-26,Italy,7.0,2.83,299,False
@@ -524,7 +530,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-27,Lebanon,31.05,9.22,255,False
 2026-12-29,Lebanon,1.95,8.23,257,False
 2026-12-30,Lebanon,1.89,8.28,318,False
-2026-12-31,Lebanon,2.98,7.62,224,False
+2026-12-31,Lebanon,3.2,7.65,302,False
 2026-11-06,Liberia,1.34,1.34,149,False
 2026-11-10,Liberia,0.19,0.76,259,False
 2026-11-11,Liberia,1.34,0.96,224,False
@@ -538,7 +544,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-28,Libya,0.21,4.65,322,False
 2026-11-29,Libya,2.55,3.46,137,False
 2026-12-20,Libya,1.43,1.35,105,False
-2026-12-31,Libya,0.74,1.33,224,False
+2026-12-31,Libya,1.21,1.4,302,False
 2026-11-22,Madagascar,0.4,0.4,252,False
 2026-11-25,Madagascar,0.98,0.69,305,False
 2026-11-20,Malaysia,0.25,0.25,297,False
@@ -555,10 +561,11 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-28,Mexico,0.16,4.98,322,False
 2026-12-28,Mexico,0.53,1.58,187,False
 2026-12-30,Mexico,0.1,1.14,318,False
+2027-01-01,Mexico,2.11,0.84,71,False
 2026-11-05,Morocco,0.7,0.7,142,False
 2026-12-29,Mozambique,6.23,6.23,257,False
 2026-12-30,Mozambique,4.72,5.48,318,False
-2026-12-31,Mozambique,4.46,5.14,224,False
+2026-12-31,Mozambique,4.3,5.08,302,False
 2026-11-09,Myanmar,0.62,0.62,161,False
 2026-11-19,Myanmar,1.74,1.18,144,False
 2026-11-20,Myanmar,1.18,1.18,297,False
@@ -623,7 +630,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-21,North Korea,0.64,1.24,157,False
 2026-12-22,North Korea,0.56,1.01,180,False
 2026-12-30,North Korea,0.73,0.88,318,False
-2026-12-31,North Korea,0.15,0.8,224,False
+2026-12-31,North Korea,0.11,0.8,302,False
+2027-01-01,North Korea,0.47,0.73,71,False
 2026-11-03,Oman,3.68,3.68,95,False
 2026-11-08,Oman,0.34,2.01,292,False
 2026-11-23,Oman,1.0,1.67,166,False
@@ -668,6 +676,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,Pakistan,1.6,8.44,187,False
 2026-12-29,Pakistan,0.13,7.31,257,False
 2026-12-30,Pakistan,3.85,7.58,318,False
+2026-12-31,Pakistan,7.95,8.32,302,False
 2026-11-03,Palestine,2.63,2.63,95,False
 2026-11-05,Palestine,3.52,3.08,142,False
 2026-11-06,Palestine,9.17,5.11,149,False
@@ -679,13 +688,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-14,Palestine,10.81,7.72,74,False
 2026-11-15,Palestine,6.25,7.3,40,True
 2026-11-18,Palestine,7.69,8.38,65,False
-2026-11-19,Palestine,5.21,8.06,144,False
-2026-11-20,Palestine,4.6,7.12,297,False
-2026-11-21,Palestine,6.67,7.28,160,False
-2026-11-22,Palestine,4.96,6.6,252,False
-2026-11-23,Palestine,7.53,6.13,166,False
-2026-11-24,Palestine,3.09,5.68,286,False
-2026-11-25,Palestine,6.39,5.49,305,False
+2026-11-19,Palestine,5.9,8.16,144,False
+2026-11-20,Palestine,4.6,7.22,297,False
+2026-11-21,Palestine,6.67,7.38,160,False
+2026-11-22,Palestine,4.96,6.7,252,False
+2026-11-23,Palestine,7.53,6.23,166,False
+2026-11-24,Palestine,3.09,5.78,286,False
+2026-11-25,Palestine,6.39,5.59,305,False
 2026-11-26,Palestine,7.56,5.83,299,False
 2026-11-27,Palestine,4.94,5.88,334,False
 2026-11-28,Palestine,17.11,7.37,322,False
@@ -709,19 +718,20 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,Palestine,3.74,9.47,187,False
 2026-12-29,Palestine,11.28,9.75,257,False
 2026-12-30,Palestine,1.89,8.43,318,False
+2027-01-01,Palestine,9.86,8.94,71,False
 2026-11-20,Panama,0.34,0.34,297,False
 2026-11-07,Paraguay,0.88,0.88,339,False
 2026-11-28,Philippines,0.31,0.31,322,False
 2026-12-30,Philippines,0.63,0.47,318,False
 2026-11-03,Poland,4.74,4.74,95,False
 2026-11-07,Poland,52.8,28.77,339,False
-2026-11-08,Poland,25.86,27.8,292,False
-2026-11-09,Poland,20.81,26.05,161,False
-2026-11-13,Poland,1.6,21.16,94,False
-2026-11-19,Poland,1.04,17.81,144,False
-2026-11-20,Poland,0.51,15.34,297,False
-2026-11-22,Poland,2.88,15.07,252,False
-2026-11-23,Poland,1.0,7.67,166,False
+2026-11-08,Poland,25.51,27.68,292,False
+2026-11-09,Poland,20.81,25.96,161,False
+2026-11-13,Poland,1.6,21.09,94,False
+2026-11-19,Poland,1.04,17.75,144,False
+2026-11-20,Poland,0.51,15.29,297,False
+2026-11-22,Poland,2.88,15.02,252,False
+2026-11-23,Poland,1.0,7.62,166,False
 2026-11-24,Poland,0.52,4.05,286,False
 2026-12-05,Poland,0.38,1.13,133,False
 2026-12-09,Poland,3.18,1.36,157,False
@@ -751,13 +761,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-04,Russia,0.68,7.32,49,True
 2026-11-05,Russia,5.28,6.64,142,False
 2026-11-06,Russia,13.98,8.47,149,False
-2026-11-07,Russia,8.92,8.56,339,False
-2026-11-08,Russia,5.62,8.07,292,False
-2026-11-09,Russia,3.31,7.39,161,False
-2026-11-10,Russia,4.21,6.0,259,False
-2026-11-11,Russia,7.89,7.03,224,False
-2026-11-13,Russia,6.65,7.23,94,False
-2026-11-14,Russia,3.6,5.74,74,False
+2026-11-07,Russia,9.41,8.66,339,False
+2026-11-08,Russia,5.62,8.15,292,False
+2026-11-09,Russia,3.31,7.46,161,False
+2026-11-10,Russia,4.21,6.07,259,False
+2026-11-11,Russia,7.89,7.1,224,False
+2026-11-13,Russia,6.65,7.3,94,False
+2026-11-14,Russia,3.6,5.81,74,False
 2026-11-15,Russia,0.83,4.59,40,True
 2026-11-18,Russia,20.9,6.77,65,False
 2026-11-19,Russia,11.08,7.88,144,False
@@ -795,7 +805,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,Russia,8.89,12.31,187,False
 2026-12-29,Russia,3.76,11.83,257,False
 2026-12-30,Russia,18.32,12.6,318,False
-2026-12-31,Russia,13.47,12.85,224,False
+2026-12-31,Russia,10.49,12.43,302,False
+2027-01-01,Russia,2.58,9.07,71,False
 2026-11-03,Rwanda,1.05,1.05,95,False
 2026-12-06,Rwanda,5.49,3.27,91,False
 2026-11-22,San Marino,0.99,0.99,252,False
@@ -832,7 +843,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,Saudi Arabia,2.14,5.21,187,False
 2026-12-29,Saudi Arabia,0.97,3.25,257,False
 2026-12-30,Saudi Arabia,1.47,3.19,318,False
-2026-12-31,Saudi Arabia,0.78,2.94,224,False
+2026-12-31,Saudi Arabia,0.58,2.91,302,False
+2027-01-01,Saudi Arabia,3.52,2.67,71,False
 2026-11-27,Serbia,0.9,0.9,334,False
 2026-12-13,Serbia,8.42,4.66,95,False
 2026-12-20,Serbia,1.59,3.64,105,False
@@ -843,11 +855,11 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-27,Serbia,3.92,4.17,255,False
 2026-12-28,Serbia,0.27,3.01,187,False
 2026-12-30,Serbia,2.2,3.09,318,False
-2026-12-31,Serbia,6.25,3.17,224,False
+2026-12-31,Serbia,4.64,2.94,302,False
 2026-11-20,Singapore,0.25,0.25,297,False
 2026-11-24,Singapore,0.12,0.18,286,False
 2026-12-29,Singapore,0.65,0.34,257,False
-2026-12-31,Singapore,1.34,0.59,224,False
+2026-12-31,Singapore,0.99,0.5,302,False
 2026-11-06,Somalia,2.01,2.01,149,False
 2026-11-11,Somalia,0.45,1.23,224,False
 2026-11-18,Somalia,3.85,2.1,65,False
@@ -859,7 +871,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-03,South Africa,1.05,1.05,95,False
 2026-11-20,South Africa,0.76,0.9,297,False
 2026-12-05,South Africa,1.75,1.19,133,False
-2026-12-31,South Africa,1.12,1.17,224,False
+2026-12-31,South Africa,0.83,1.1,302,False
 2026-11-08,South Korea,0.34,0.34,292,False
 2026-11-09,South Korea,1.86,1.1,161,False
 2026-11-10,South Korea,0.19,0.8,259,False
@@ -899,7 +911,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-26,Sudan,14.0,5.47,25,True
 2026-12-27,Sudan,2.35,5.65,255,False
 2026-12-30,Sudan,0.68,5.44,318,False
-2026-12-31,Sudan,6.25,4.87,224,False
+2026-12-31,Sudan,6.29,4.88,302,False
 2026-11-28,Sweden,0.21,0.21,322,False
 2026-11-19,Switzerland,0.35,0.35,144,False
 2026-11-21,Switzerland,0.83,0.59,160,False
@@ -932,7 +944,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-25,Syria,3.26,3.46,92,False
 2026-12-27,Syria,3.73,3.38,255,False
 2026-12-30,Syria,2.15,2.79,318,False
-2026-12-31,Syria,0.78,2.3,224,False
+2026-12-31,Syria,0.58,2.28,302,False
 2026-11-08,Taiwan,2.91,2.91,292,False
 2026-11-22,Taiwan,2.38,2.64,252,False
 2026-11-25,Taiwan,0.33,1.87,305,False
@@ -960,7 +972,7 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-27,Turkey,0.65,1.29,255,False
 2026-12-29,Turkey,0.58,0.82,257,False
 2026-12-30,Turkey,2.2,1.09,318,False
-2026-12-31,Turkey,0.89,1.11,224,False
+2026-12-31,Turkey,0.66,1.07,302,False
 2026-11-06,Turkmenistan,0.5,0.5,149,False
 2026-11-24,Uganda,0.52,0.52,286,False
 2026-11-25,Uganda,0.16,0.34,305,False
@@ -970,13 +982,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-04,Ukraine,1.7,7.3,49,True
 2026-11-05,Ukraine,0.35,4.98,142,False
 2026-11-06,Ukraine,5.59,5.13,149,False
-2026-11-07,Ukraine,8.19,5.74,339,False
-2026-11-08,Ukraine,9.22,6.32,292,False
-2026-11-09,Ukraine,0.57,5.5,161,False
-2026-11-10,Ukraine,3.44,4.15,259,False
-2026-11-11,Ukraine,6.32,4.81,224,False
-2026-11-13,Ukraine,10.37,6.24,94,False
-2026-11-14,Ukraine,8.78,6.7,74,False
+2026-11-07,Ukraine,8.68,5.84,339,False
+2026-11-08,Ukraine,9.22,6.4,292,False
+2026-11-09,Ukraine,0.57,5.57,161,False
+2026-11-10,Ukraine,3.44,4.22,259,False
+2026-11-11,Ukraine,6.32,4.88,224,False
+2026-11-13,Ukraine,10.37,6.31,94,False
+2026-11-14,Ukraine,8.78,6.77,74,False
 2026-11-15,Ukraine,17.5,8.03,40,True
 2026-11-18,Ukraine,9.62,8.09,65,False
 2026-11-19,Ukraine,11.08,9.59,144,False
@@ -1014,7 +1026,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,Ukraine,10.16,10.01,187,False
 2026-12-29,Ukraine,3.63,10.21,257,False
 2026-12-30,Ukraine,13.44,10.15,318,False
-2026-12-31,Ukraine,4.54,9.17,224,False
+2026-12-31,Ukraine,3.53,9.03,302,False
+2027-01-01,Ukraine,1.17,6.01,71,False
 2026-11-03,United Arab Emirates,0.26,0.26,95,False
 2026-11-07,United Arab Emirates,1.18,0.72,339,False
 2026-11-08,United Arab Emirates,0.51,0.65,292,False
@@ -1037,13 +1050,13 @@ date,country,index,index_7d,headlines,low_coverage
 2026-11-05,United Kingdom,1.41,3.34,142,False
 2026-11-06,United Kingdom,2.68,3.12,149,False
 2026-11-07,United Kingdom,2.06,2.85,339,False
-2026-11-08,United Kingdom,4.97,3.28,292,False
-2026-11-11,United Kingdom,1.49,2.98,224,False
-2026-11-13,United Kingdom,2.13,2.86,94,False
-2026-11-14,United Kingdom,4.73,2.78,74,False
-2026-11-20,United Kingdom,0.34,2.63,297,False
-2026-11-22,United Kingdom,1.29,2.43,252,False
-2026-11-23,United Kingdom,0.6,2.22,166,False
+2026-11-08,United Kingdom,4.62,3.21,292,False
+2026-11-11,United Kingdom,1.49,2.92,224,False
+2026-11-13,United Kingdom,2.13,2.81,94,False
+2026-11-14,United Kingdom,4.73,2.73,74,False
+2026-11-20,United Kingdom,0.34,2.58,297,False
+2026-11-22,United Kingdom,1.29,2.38,252,False
+2026-11-23,United Kingdom,0.6,2.17,166,False
 2026-11-24,United Kingdom,1.4,1.71,286,False
 2026-11-26,United Kingdom,1.34,1.69,299,False
 2026-11-27,United Kingdom,1.65,1.62,334,False
@@ -1059,34 +1072,34 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,United Kingdom,0.36,4.31,187,False
 2026-12-29,United Kingdom,3.89,4.81,257,False
 2026-12-30,United Kingdom,0.84,4.34,318,False
-2026-12-31,United Kingdom,2.23,2.99,224,False
+2026-12-31,United Kingdom,2.65,3.05,302,False
 2026-11-03,United States,22.37,22.37,95,False
 2026-11-04,United States,24.15,23.26,49,True
 2026-11-05,United States,15.61,20.71,142,False
 2026-11-06,United States,20.19,20.58,149,False
-2026-11-07,United States,17.92,20.05,339,False
-2026-11-08,United States,14.9,19.19,292,False
-2026-11-09,United States,10.87,18.0,161,False
-2026-11-10,United States,35.1,19.82,259,False
-2026-11-11,United States,19.57,19.17,224,False
-2026-11-13,United States,36.97,22.22,94,False
-2026-11-14,United States,12.61,21.13,74,False
-2026-11-15,United States,10.0,20.0,40,True
-2026-11-18,United States,33.97,22.73,65,False
-2026-11-19,United States,10.73,22.71,144,False
+2026-11-07,United States,18.12,20.09,339,False
+2026-11-08,United States,14.9,19.22,292,False
+2026-11-09,United States,10.87,18.03,161,False
+2026-11-10,United States,35.68,19.93,259,False
+2026-11-11,United States,19.57,19.28,224,False
+2026-11-13,United States,36.97,22.33,94,False
+2026-11-14,United States,12.61,21.25,74,False
+2026-11-15,United States,10.0,20.09,40,True
+2026-11-18,United States,33.97,22.81,65,False
+2026-11-19,United States,10.73,22.79,144,False
 2026-11-20,United States,10.52,19.2,297,False
 2026-11-21,United States,11.88,18.1,160,False
 2026-11-22,United States,14.12,14.83,252,False
 2026-11-23,United States,11.45,14.67,166,False
-2026-11-24,United States,12.56,15.03,286,False
-2026-11-25,United States,11.8,11.87,305,False
-2026-11-26,United States,8.19,11.5,299,False
-2026-11-27,United States,14.11,12.02,334,False
-2026-11-28,United States,9.34,11.65,322,False
-2026-11-29,United States,3.65,10.16,137,False
-2026-12-05,United States,31.77,13.06,133,False
-2026-12-06,United States,12.55,13.06,91,False
-2026-12-07,United States,47.83,18.21,46,True
+2026-11-24,United States,13.43,15.16,286,False
+2026-11-25,United States,11.8,11.99,305,False
+2026-11-26,United States,7.53,11.53,299,False
+2026-11-27,United States,14.11,12.05,334,False
+2026-11-28,United States,9.34,11.68,322,False
+2026-11-29,United States,3.65,10.19,137,False
+2026-12-05,United States,31.77,13.09,133,False
+2026-12-06,United States,12.55,12.96,91,False
+2026-12-07,United States,47.83,18.11,46,True
 2026-12-08,United States,18.96,19.74,80,False
 2026-12-09,United States,10.62,19.25,157,False
 2026-12-10,United States,18.16,20.51,78,False
@@ -1108,7 +1121,8 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,United States,57.19,17.95,187,False
 2026-12-29,United States,50.58,22.3,257,False
 2026-12-30,United States,31.89,25.27,318,False
-2026-12-31,United States,19.94,27.28,224,False
+2026-12-31,United States,20.25,27.32,302,False
+2027-01-01,United States,30.05,30.17,71,False
 2026-11-05,Venezuela,2.11,2.11,142,False
 2026-11-07,Venezuela,0.74,1.42,339,False
 2026-11-08,Venezuela,0.17,1.01,292,False
@@ -1148,5 +1162,6 @@ date,country,index,index_7d,headlines,low_coverage
 2026-12-28,Yemen,6.42,7.32,187,False
 2026-12-29,Yemen,11.28,7.65,257,False
 2026-12-30,Yemen,0.94,5.69,318,False
-2026-12-31,Yemen,4.8,6.01,224,False
+2026-12-31,Yemen,3.56,5.83,302,False
+2027-01-01,Yemen,3.52,5.14,71,False
 2026-11-24,Zimbabwe,1.05,1.05,286,False
